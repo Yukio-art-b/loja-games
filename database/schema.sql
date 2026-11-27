@@ -92,3 +92,7 @@ INSERT INTO produtos (categoria_id, nome, descricao, preco, estoque, imagem) VAL
 (2, 'Headset Gamer', 'Headset com microfone e som surround virtual.', 189.90, 12, 'img/headset.jpg'),
 (3, 'Controle Sem Fio', 'Controle compatível com PC e consoles.', 299.90, 8, 'img/controle.jpg'),
 (4, 'Pelúcia Hornet', 'Pelúcia de 25 cm da personagem Hornet.', 89.90, 18, 'img/pelucia-hornet.jpg');
+
+-- Produto adicional
+INSERT INTO produtos (categoria_id, nome, descricao, preco, estoque, imagem) VALUES
+(1, 'GTA 6', 'Aventura de mundo aberto e ação.', 349.90, 10, 'img/gta6.jpg');
